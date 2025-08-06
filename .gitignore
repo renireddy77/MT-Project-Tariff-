@@ -1,0 +1,26 @@
+# Virtual environments
+venv/
+.env/
+
+# Cache
+__pycache__/
+*.pyc
+*.pyo
+*.pyd
+
+# Data (large files)
+*.csv
+*.xlsx
+*.mp4
+*.db
+*.sqlite
+chroma_index/
+
+# Logs
+*.log
+
+# IDE / OS
+.vscode/
+.idea/
+.DS_Store
+Thumbs.db
