@@ -1,3 +1,4 @@
+@"
 # Virtual environments
 venv/
 .env/
@@ -24,3 +25,4 @@ chroma_index/
 .idea/
 .DS_Store
 Thumbs.db
+"@ | Out-File -Encoding UTF8 .gitignore
