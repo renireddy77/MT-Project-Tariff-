@@ -55,7 +55,7 @@ Ensure the following are installed:
 
 ---
 1. Clone the Repository
-git clone https://github.com/yourusername/tariffbot.git
+git clone [https://github.com/yourusername/tariffbot.git](https://github.com/renireddy77/MT-Project-Tariff-/tree/main)
 cd tariffbot
 
 2. Create & Activate Virtual Environment
