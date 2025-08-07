@@ -6,7 +6,7 @@ TariffBot is an interactive AI assistant that helps users analyze tariff impacts
 
 ---
 
-## 🚀 Features
+# Features
 
 | Feature | Description |
 |--------|-------------|
@@ -19,7 +19,7 @@ TariffBot is an interactive AI assistant that helps users analyze tariff impacts
 
 ---
 
-## 🧠 Tech Stack
+# Tech Stack
 
 - **Backend:** Python, FastAPI
 - **Frontend:** Gradio (custom themed)
@@ -30,7 +30,7 @@ TariffBot is an interactive AI assistant that helps users analyze tariff impacts
 
 ---
 
-## 📁 Folder Structure
+# Folder Structure
 
 TariffBot/
 ├── app/
@@ -45,9 +45,7 @@ TariffBot/
 └── .env # OpenAI API key
 
 
-## ⚙️ Setup Instructions
-
-### ✅ Prerequisites
+# Setup Instructions
 
 Ensure the following are installed:
 
@@ -57,8 +55,6 @@ Ensure the following are installed:
 
 ---
 1. Clone the Repository
-
-```bash
 git clone https://github.com/yourusername/tariffbot.git
 cd tariffbot
 
@@ -77,11 +73,28 @@ python -m app.rag.build_chroma
 You should see:
 ✅ Chroma DB built successfully with tariff dataset.
 
-🚀 6. Start the Backend API
+6. Start the Backend API
 python run.py
 You should see it running at:
 http://127.0.0.1:8000
 
-💻 7. Launch the Gradio UI
+7. Launch the Gradio UI
 Open a second terminal (same virtual environment):
 python gradio.app.py
+
+Sample Outputs:
+<img width="1876" height="1136" alt="image" src="https://github.com/user-attachments/assets/ff16741e-f4ff-4a9e-87d6-055ce9776f16" />
+
+<img width="1684" height="603" alt="image" src="https://github.com/user-attachments/assets/c398621a-9a39-4453-b749-7cf834c37528" />
+
+<img width="1664" height="971" alt="image" src="https://github.com/user-attachments/assets/68fd7a06-2a4a-4028-8a4d-7e11e911983c" />
+
+<img width="1620" height="1374" alt="image" src="https://github.com/user-attachments/assets/79f1890a-b4e3-4f4b-979d-562cbec9cfa9" />
+
+<img width="1624" height="859" alt="image" src="https://github.com/user-attachments/assets/03ccdd0a-b827-44b6-9885-742183585fce" />
+
+<img width="1459" height="535" alt="image" src="https://github.com/user-attachments/assets/f22ced11-00ca-460e-8a3b-ad7bd920eed0" />
+
+
+
+
